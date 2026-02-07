@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hamza Ansari | Front-End Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="progress"></div>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Hamza.dev</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="section hero">
+    <h1>Hi, I’m <span class="accent">Hamza Ansari</span></h1>
+    <h2 id="typing"></h2>
+    <p class="sub">
+      I design and build interactive web experiences using JavaScript.
+    </p>
+    <button onclick="scrollToProjects()">View My Work</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2 class="reveal">About Me</h2>
+
+    <p class="reveal delay">
+      I am a motivated student and aspiring front-end developer with a strong
+      passion for technology, creativity, and problem-solving. My interest in
+      web development began with curiosity about how websites function, and it
+      quickly evolved into a serious skill that I actively practice and refine.
+    </p>
+
+    <p class="reveal delay2">
+      My primary focus is on JavaScript, along with HTML and CSS. I enjoy building
+      clean user interfaces, smooth animations, and interactive features that
+      enhance user experience. I believe strong fundamentals are the backbone of
+      great software, so I prioritize writing clear, readable, and logical code.
+    </p>
+
+    <p class="reveal delay3">
+      I continuously improve my skills by building small but meaningful projects
+      such as calculators, counters, and UI components. Each project helps me
+      understand real-world development challenges and strengthens my confidence
+      as a developer.
+    </p>
+
+    <p class="reveal delay4">
+      My long-term goal is to become a professional web developer who contributes
+      to impactful digital products and keeps evolving with modern technologies.
+      For me, coding is not just about writing code — it’s about creating
+      experiences and solving problems efficiently.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section dark">
+    <h2 class="reveal">Projects</h2>
+
+    <div class="grid">
+      <div class="card reveal">🧠 Counter App</div>
+      <div class="card reveal delay">🧮 Calculator</div>
+      <div class="card reveal delay2">🌦 Weather App</div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2 class="reveal">Contact</h2>
+    <p class="reveal delay">Email: hamzaalidaurala.dev@email.com</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
